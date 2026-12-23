@@ -1,14 +1,10 @@
-# Boteco RWX apresenta
+# Boteco RWX apresenta: Clint Eastwood
 
-O molde das apresentações ao vivo do Boteco RWX: um site editorial dividido em partes (abas), com texto pra ler em voz alta e o vídeo ou a imagem já no ponto certo de cada trecho.
+Apresentação ao vivo do Boteco RWX sobre Clint Eastwood, criada a partir do molde [boteco-apresentacao](https://github.com/fezupo/boteco-apresentacao).
 
-Nasceu da estrutura da live de *Classroom of the Elite* ([ClassroomRWX](https://github.com/fezupo/ClassroomRWX)), sem o conteúdo dela.
+Site: https://fezupo.github.io/boteco-clint-eastwood/
 
-## Como fazer uma apresentação nova
-
-1. Neste repositório, clique em **Use this template → Create a new repository** e dê o nome do tema (ex.: `boteco-frieren`). Deixe **Public**.
-2. No repositório novo, edite **só o `conteudo.js`**: capa (`meta`), partes, blocos e mídias. O próprio arquivo explica cada campo.
-3. Em **Settings → Pages**, escolha **Source: GitHub Actions**. A cada mudança na `main`, o site é publicado em `https://fezupo.github.io/NOME-DO-REPO/`.
+Pra montar o roteiro, edite **só o `conteudo.js`**: partes (abas), blocos e mídias. O próprio arquivo explica cada campo.
 
 ## Arquivos
 
