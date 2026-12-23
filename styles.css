@@ -357,3 +357,6 @@ button{font:inherit}
   .part-nav button{grid-row:2}
   .footer{flex-direction:column}
 }
+
+/* Frase da capa respeita quebra de linha do conteudo.js (\n) */
+.hero-lead{white-space:pre-line}
