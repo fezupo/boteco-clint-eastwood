@@ -22,8 +22,8 @@ window.BOTECO_APRESENTACAO = {
     {
       tab: "Prefácio",
       kicker: "Prefácio",
-      title: "QUEM É ESSE CARA?",
-      intro: "Antes de falar de filme, a gente precisa entender o tamanho do homem. Clint Eastwood não é só um ator de faroeste: é um jeito de ser durão que o cinema copiou por mais de 60 anos. E aos 96 anos, depois de 72 anos de carreira, ele finalmente pendurou as botas.",
+      title: "QUEM FOI ESSE CARA?",
+      intro: "Antes de falar de filme, a gente precisa entender o tamanho do homem. Clint Eastwood não foi só um ator de faroeste: foi um jeito de ser durão que o cinema copiou por mais de 60 anos. No dia 22 de dezembro de 2026, aos 96 anos, o maior caubói do cinema cavalgou pela última vez.",
 
       heroPoster: "",
       heroPosition: "50% 30%",
@@ -95,14 +95,14 @@ window.BOTECO_APRESENTACAO = {
           eyebrow: "O que ele representa",
           title: "O último durão de Hollywood",
           paragraphs: [
-            "Clint é o símbolo do homem de poucas palavras que resolve as coisas do jeito dele, dentro e fora da tela. Até prefeito de Carmel, na Califórnia, ele foi, de 1986 a 1988.",
-            "Trabalhou até depois dos 90: Gran Torino, A Mula, Cry Macho e <strong>Jurado Nº 2 (2024)</strong>, que deve ter sido o último. Em 2026, aos 96, a família confirmou que ele se aposentou. <strong>Fecha a cortina de uma lenda viva.</strong>"
+            "Clint virou o símbolo do homem de poucas palavras que resolve as coisas do jeito dele, dentro e fora da tela. Até prefeito de Carmel, na Califórnia, ele foi, de 1986 a 1988.",
+            "Trabalhou até depois dos 90: Gran Torino, A Mula, Cry Macho e <strong>Jurado Nº 2 (2024)</strong>, o último filme. Em 2026 a família confirmou a aposentadoria e, no dia <strong>22 de dezembro</strong>, ele morreu em casa, em Carmel, aos 96 anos. <strong>Saiu de cena a última lenda da velha Hollywood.</strong>"
           ],
           media: {
             provider: "image",
             src: "",
             label: "Foto",
-            title: "Clint já veterano, em Gran Torino ou nos sets recentes",
+            title: "Clint já veterano, em Gran Torino ou nos últimos anos",
             caption: "O mesmo olhar, décadas depois."
           }
         }
