@@ -14,7 +14,7 @@
   const setText = (id, v) => { const el = document.getElementById(id); if (el && v) el.textContent = v; };
   if (meta.pageTitle) document.title = meta.pageTitle;
   setText("heroKicker", meta.kicker);
-  if (!meta.kicker) { const k = document.getElementById("heroKicker"); if (k) k.hidden = true; }
+  { const k = document.getElementById("heroKicker"); if (k) k.hidden = !meta.kicker; }
   setText("heroTitle", meta.title);
   setText("heroTitleAccent", meta.titleAccent);
   setText("heroLead", meta.lead);
