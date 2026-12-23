@@ -142,12 +142,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/01-dolares-rawhide.jpg",
                 "title": "Clint em Rawhide",
                 "caption": "O caubói da TV antes da Itália."
               },
               {
-                "src": "",
+                "src": "fotos/02-dolares-clint-leone-set.jpg",
                 "title": "Clint e Sergio Leone no set",
                 "caption": "O começo da parceria que mudou o faroeste."
               }
@@ -162,9 +162,9 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/03-dolares-punhado-chegada.jpg",
               "label": "Foto",
-              "title": "Foto de Por um Punhado de Dólares",
+              "title": "A chegada do Homem Sem Nome",
               "caption": "O Homem Sem Nome chegando na cidade."
             }
           },
@@ -177,17 +177,17 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/04-dolares-poncho.jpg",
                 "title": "O poncho",
                 "caption": "A peça que virou símbolo do faroeste espaguete."
               },
               {
-                "src": "",
+                "src": "fotos/05-dolares-olhar-apertado.jpg",
                 "title": "O olhar apertado",
                 "caption": "Sol e refletor: o close mais copiado do gênero."
               },
               {
-                "src": "",
+                "src": "fotos/06-dolares-charuto.jpg",
                 "title": "O charuto",
                 "caption": "Mais um item que ele trouxe de casa."
               }
@@ -202,7 +202,7 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/07-dolares-clint-lee-van-cleef.jpg",
               "label": "Foto",
               "title": "Clint e Lee Van Cleef",
               "caption": "Os caçadores de recompensa de Por uns Dólares a Mais."
@@ -217,17 +217,17 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/08-dolares-blondie.jpg",
                 "title": "O Bom: Clint como Blondie",
                 "caption": "O Homem Sem Nome no fim da trilogia."
               },
               {
-                "src": "",
+                "src": "fotos/09-dolares-sentenza-angel-eyes.jpg",
                 "title": "O Mau: Lee Van Cleef como Sentenza",
                 "caption": "O vilão de olhar gelado."
               },
               {
-                "src": "",
+                "src": "fotos/10-dolares-tuco.jpg",
                 "title": "O Feio: Eli Wallach como Tuco",
                 "caption": "O personagem que rouba o filme."
               }
@@ -269,12 +269,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/11-dirty-harry-papel.jpg",
                 "title": "Harry Callahan",
                 "caption": "O papel que sobrou pro Clint."
               },
               {
-                "src": "",
+                "src": "fotos/12-dirty-harry-clint-don-siegel-set.jpg",
                 "title": "Clint e Don Siegel no set",
                 "caption": "A dupla que fez o filme acontecer."
               }
@@ -304,12 +304,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/13-dirty-harry-44-magnum-close.jpg",
                 "title": "A .44 Magnum em close",
                 "caption": "O revólver mais famoso do cinema."
               },
               {
-                "src": "",
+                "src": "fotos/14-dirty-harry-apontando-arma.jpg",
                 "title": "Harry apontando a arma",
                 "caption": "A pose que virou pôster no mundo inteiro."
               }
@@ -324,17 +324,17 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/15-magnum-force.jpg",
                 "title": "Magnum 44 (1973)",
                 "caption": "Harry contra policiais justiceiros."
               },
               {
-                "src": "",
+                "src": "fotos/16-the-enforcer.jpg",
                 "title": "Sem Medo da Morte (1976)",
                 "caption": "Harry ganha uma parceira."
               },
               {
-                "src": "",
+                "src": "fotos/17-the-dead-pool.jpg",
                 "title": "Dirty Harry na Lista Negra (1988)",
                 "caption": "Com Liam Neeson e Jim Carrey."
               }
@@ -349,7 +349,7 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/18-sudden-impact.jpg",
               "label": "Foto",
               "title": "Clint em Impacto Fulminante",
               "caption": "O filme do bordão mais famoso da carreira dele."
@@ -391,12 +391,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/19-imperdoaveis-munny.jpg",
                 "title": "Clint como William Munny",
                 "caption": "O pistoleiro aposentado que volta pra um último trabalho."
               },
               {
-                "src": "",
+                "src": "fotos/20-imperdoaveis-little-bill.jpg",
                 "title": "Gene Hackman como Little Bill",
                 "caption": "O xerife que levou o Oscar de Ator Coadjuvante."
               }
@@ -411,10 +411,10 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/21-imperdoaveis-munny-chuva-climax-saloon.jpg",
               "label": "Foto",
-              "title": "Foto de Os Imperdoáveis",
-              "caption": "William Munny e a chuva, no clímax do filme."
+              "title": "Munny na chuva, no clímax do filme",
+              "caption": "A cena do saloon que fecha o acerto de contas."
             }
           },
           {
@@ -426,12 +426,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/22-imperdoaveis-clint-oscar-1993.jpg",
                 "title": "Clint com o Oscar de 1993",
                 "caption": "A noite em que o ator virou autor de vez."
               },
               {
-                "src": "",
+                "src": "fotos/23-imperdoaveis-hackman-oscar.jpg",
                 "title": "Gene Hackman com o Oscar",
                 "caption": "Little Bill premiado."
               }
@@ -454,9 +454,9 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/24-menina-ouro-frankie-maggie.jpg",
               "label": "Foto",
-              "title": "Foto de Menina de Ouro",
+              "title": "Frankie e Maggie no ringue",
               "caption": "Frankie Dunn e Maggie Fitzgerald."
             }
           },
@@ -469,17 +469,17 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/25-menina-ouro-hilary-swank-treinando.jpg",
                 "title": "Hilary Swank treinando",
                 "caption": "A preparação pesada da Maggie."
               },
               {
-                "src": "",
+                "src": "fotos/26-menina-ouro-morgan-freeman-scrap.jpg",
                 "title": "Morgan Freeman como Scrap",
                 "caption": "O narrador e amigo do Frankie."
               },
               {
-                "src": "",
+                "src": "fotos/27-menina-ouro-lucia-rijker-billie-blue-bear.jpg",
                 "title": "Lucia Rijker como Billie",
                 "caption": "A boxeadora de verdade no papel da rival."
               }
@@ -494,7 +494,7 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/28-menina-ouro-clint-dirigindo-set.jpg",
               "label": "Foto",
               "title": "Clint dirigindo Menina de Ouro",
               "caption": "Diretor, ator e compositor no mesmo filme."
@@ -509,14 +509,14 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/29-menina-ouro-clint-oscar-diretor-2005.jpg",
                 "title": "Clint com o Oscar de Melhor Diretor",
                 "caption": "O diretor mais velho a vencer."
               },
               {
-                "src": "",
-                "title": "Hilary Swank e Morgan Freeman com as estatuetas",
-                "caption": "Dois atores premiados pelo mesmo filme."
+                "src": "fotos/30-menina-ouro-hilary-freeman-estatuetas-oscar.jpg",
+                "title": "Os premiados de 2005",
+                "caption": "Hilary Swank e Morgan Freeman com as estatuetas, junto com outros premiados da noite."
               }
             ]
           }
@@ -556,12 +556,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/31-gran-torino-thao.jpg",
                 "title": "Bee Vang como Thao",
                 "caption": "O vizinho que o Walt resolve proteger."
               },
               {
-                "src": "",
+                "src": "fotos/32-gran-torino-sue.jpg",
                 "title": "Ahney Her como Sue",
                 "caption": "A irmã do Thao, que quebra o gelo com o Walt."
               }
@@ -591,7 +591,7 @@ window.BOTECO_APRESENTACAO = {
             ],
             "media": {
               "provider": "image",
-              "src": "",
+              "src": "fotos/33-a-mula-clint-eastwood.jpg",
               "label": "Foto",
               "title": "Clint em A Mula",
               "caption": "Earl Stone, o idoso que virou mula do cartel."
@@ -606,12 +606,12 @@ window.BOTECO_APRESENTACAO = {
             ],
             "gallery": [
               {
-                "src": "",
+                "src": "fotos/34-cry-macho-clint-eastwood.jpg",
                 "title": "Clint em Cry Macho",
                 "caption": "De volta ao chapéu de caubói, aos 91."
               },
               {
-                "src": "",
+                "src": "fotos/35-juror-no-2-bastidores.jpg",
                 "title": "Bastidores de Jurado Nº 2",
                 "caption": "O último filme, só atrás da câmera."
               }
