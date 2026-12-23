@@ -37,16 +37,15 @@ window.BOTECO_APRESENTACAO = {
             "Cada item desta lista vira um parágrafo, escrito pra ser lido em voz alta.",
             "Dá pra usar <strong>negrito</strong> pra marcar a frase de impacto."
           ],
-          // Mídia é opcional. Sem o campo "media", o bloco fica só com texto.
+          // Esta apresentação é só com FOTO, sem vídeo (evita bloqueio na live).
+          // Coloque a foto na pasta fotos/ e use src: "fotos/nome.jpg".
+          // Sem o campo "media", o bloco fica só com texto.
           media: {
-            provider: "youtube",             // youtube | dailymotion | gdrive | image | (vazio = espaço reservado)
-            id: "ID_DO_VIDEO",
-            start: 0,                        // segundos (só YouTube)
-            end: 30,
-            label: "Vídeo de contexto",      // opcional
-            title: "O que esse trecho mostra",
-            tag: "00:00–00:30",              // opcional
-            caption: "Legenda curta embaixo do vídeo."
+            provider: "image",
+            src: "",                          // ex.: "fotos/clint-01.jpg"
+            label: "Foto",
+            title: "O que a foto mostra",
+            caption: "Legenda curta embaixo da foto."
           }
         },
         {
@@ -57,7 +56,7 @@ window.BOTECO_APRESENTACAO = {
           ],
           media: {
             provider: "image",
-            src: "https://exemplo.com/imagem.jpg",
+            src: "",                          // ex.: "fotos/clint-02.jpg"
             label: "Imagem",
             title: "Descrição da imagem",
             caption: "Fonte ou comentário da imagem."

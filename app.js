@@ -66,13 +66,13 @@
           allow="autoplay; fullscreen"
           allowfullscreen></iframe>
       </div>`;
-    } else if(media.provider === "image"){
+    } else if(media.provider === "image" && media.src){
       body = `<div class="video-frame"><img src="${esc(media.src)}" alt="${esc(media.title)}" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover;display:block" /></div>`;
     } else {
       body = `<div class="pending-media">
         <div>
-          <strong>Trecho local em preparação</strong>
-          <p>O espaço já está reservado na ordem correta. O vídeo ou a imagem deste trecho entra aqui, já no ponto certo.</p>
+          <strong>Foto em preparação</strong>
+          <p>O espaço já está reservado na ordem correta. A foto deste trecho entra aqui, já no ponto certo.</p>
         </div>
       </div>`;
     }
