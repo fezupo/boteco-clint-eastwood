@@ -444,6 +444,10 @@ window.BOTECO_APRESENTACAO = {
         "kicker": "Parte 04",
         "title": "MENINA DE OURO",
         "intro": "Doze anos depois, aos 74, ele voltou ao palco do Oscar. E de novo saiu com as estatuetas principais.",
+        "heroPoster": "fotos/24-menina-ouro-frankie-maggie.jpg",
+        "heroPosition": "50% 40%",
+        "heroTone": "warm",
+        "heroLayout": "landscape",
         "stories": [
           {
             "eyebrow": "O projeto",
