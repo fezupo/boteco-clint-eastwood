@@ -1,1 +1,0 @@
-Fotos da apresentação. Use no conteudo.js como src: "fotos/nome.jpg".

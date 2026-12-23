@@ -25,10 +25,10 @@ window.BOTECO_APRESENTACAO = {
       title: "QUEM FOI ESSE CARA?",
       intro: "Antes de falar de filme, a gente precisa entender o tamanho do homem. Clint Eastwood não foi só um ator de faroeste: foi um jeito de ser durão que o cinema copiou por mais de 60 anos. No dia 22 de dezembro de 2026, aos 96 anos, o maior caubói do cinema cavalgou pela última vez.",
 
-      heroPoster: "",
-      heroPosition: "50% 30%",
+      heroPoster: "fotos/01-josey-wales.jpg",
+      heroPosition: "50% 45%",
       heroTone: "warm",
-      heroLayout: "poster",
+      heroLayout: "landscape",
 
       stories: [
         {
@@ -40,10 +40,10 @@ window.BOTECO_APRESENTACAO = {
           ],
           media: {
             provider: "image",
-            src: "",
+            src: "fotos/01-josey-wales.jpg",
             label: "Foto",
-            title: "Clint jovem em Rawhide (anos 60)",
-            caption: "O começo de tudo: o caubói da TV americana."
+            title: "Josey Wales, o Fora da Lei (1976)",
+            caption: "O chapéu, a barba por fazer e o olhar apertado: o rosto que o faroeste nunca esqueceu."
           }
         },
         {
@@ -55,10 +55,10 @@ window.BOTECO_APRESENTACAO = {
           ],
           media: {
             provider: "image",
-            src: "",
+            src: "fotos/02-sad-hill.jpg",
             label: "Foto",
-            title: "O Homem Sem Nome: poncho e charuto",
-            caption: "A imagem que virou ícone do faroeste espaguete."
+            title: "O cemitério de Sad Hill, em Três Homens em Conflito (1966)",
+            caption: "O palco do duelo final da Trilogia dos Dólares, um dos mais famosos da história do cinema."
           }
         },
         {
@@ -70,10 +70,10 @@ window.BOTECO_APRESENTACAO = {
           ],
           media: {
             provider: "image",
-            src: "",
+            src: "fotos/06-dirty-harry.jpg",
             label: "Foto",
-            title: "Dirty Harry com a .44 Magnum",
-            caption: "O policial que dividiu opiniões e virou referência."
+            title: "Harry Callahan e a .44 Magnum, em Perseguidor Implacável (1971)",
+            caption: "O tira que fazia justiça do jeito dele."
           }
         },
         {
@@ -85,10 +85,10 @@ window.BOTECO_APRESENTACAO = {
           ],
           media: {
             provider: "image",
-            src: "",
+            src: "fotos/05-gran-torino-claquete.jpg",
             label: "Foto",
-            title: "Clint com o Oscar na mão",
-            caption: "Do poncho à estatueta: o ator que virou autor."
+            title: "Clint segurando a claquete de Gran Torino (2008)",
+            caption: "Diretor e ator na mesma cena: \"C. Eastwood\" escrito na claquete."
           }
         },
         {
@@ -96,14 +96,28 @@ window.BOTECO_APRESENTACAO = {
           title: "O último durão de Hollywood",
           paragraphs: [
             "Clint virou o símbolo do homem de poucas palavras que resolve as coisas do jeito dele, dentro e fora da tela. Até prefeito de Carmel, na Califórnia, ele foi, de 1986 a 1988.",
+            "E nunca teve medo de dividir opinião: em 2012, na convenção do Partido Republicano, fez um discurso inteiro <strong>conversando com uma cadeira vazia</strong>, e a cena rodou o mundo."
+          ],
+          media: {
+            provider: "image",
+            src: "fotos/03-convencao-2012.jpg",
+            label: "Foto",
+            title: "O discurso da cadeira vazia (2012)",
+            caption: "Convenção Nacional Republicana, Tampa: um dos momentos mais comentados da vida pública dele."
+          }
+        },
+        {
+          eyebrow: "A despedida",
+          title: "Até o fim com o dedo no gatilho",
+          paragraphs: [
             "Trabalhou até depois dos 90: Gran Torino, A Mula, Cry Macho e <strong>Jurado Nº 2 (2024)</strong>, o último filme. Em 2026 a família confirmou a aposentadoria e, no dia <strong>22 de dezembro</strong>, ele morreu em casa, em Carmel, aos 96 anos. <strong>Saiu de cena a última lenda da velha Hollywood.</strong>"
           ],
           media: {
             provider: "image",
-            src: "",
+            src: "fotos/04-gran-torino-rifle.jpg",
             label: "Foto",
-            title: "Clint já veterano, em Gran Torino ou nos últimos anos",
-            caption: "O mesmo olhar, décadas depois."
+            title: "Walt Kowalski em Gran Torino (2008)",
+            caption: "Décadas depois, o mesmo olhar de quem não leva desaforo pra casa."
           }
         }
       ]
