@@ -127,48 +127,118 @@ window.BOTECO_APRESENTACAO = {
         "tab": "Dólares",
         "kicker": "Parte 01",
         "title": "A TRILOGIA DOS DÓLARES",
-        "intro": "Três filmes italianos, filmados na Espanha, com orçamento de troco. Foi aqui que o Clint deixou de ser o caubói da TV e virou lenda.",
+        "intro": "Três filmes italianos, filmados na Espanha, com orçamento de troco. Foi aqui que o caubói da TV americana virou lenda do cinema.",
         "heroPoster": "fotos/02-sad-hill.jpg",
         "heroPosition": "50% 45%",
         "heroTone": "warm",
         "heroLayout": "landscape",
         "stories": [
           {
+            "eyebrow": "Antes de tudo",
+            "title": "O papel que ninguém quis",
+            "paragraphs": [
+              "Henry Fonda, Charles Bronson e James Coburn recusaram o papel. Quem indicou o Clint foi o ator <strong>Richard Harrison</strong>, que depois disse que talvez a maior contribuição dele pro cinema tenha sido recusar e passar a vez.",
+              "O Clint estava de saco cheio de fazer o Rowdy Yates em Rawhide e topou ir pra Europa por um cachê de <strong>15 mil dólares</strong>."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Clint em Rawhide",
+                "caption": "O caubói da TV antes da Itália."
+              },
+              {
+                "src": "",
+                "title": "Clint e Sergio Leone no set",
+                "caption": "O começo da parceria que mudou o faroeste."
+              }
+            ]
+          },
+          {
             "eyebrow": "1964",
             "title": "Por um Punhado de Dólares",
             "paragraphs": [
-              "O filme é uma versão não autorizada de <strong>Yojimbo</strong>, do Akira Kurosawa. O japonês viu, gostou e processou: o caso terminou em acordo, com o Kurosawa levando uma parte da bilheteria.",
-              "O Clint ganhou cerca de <strong>15 mil dólares</strong> e montou o figurino do próprio bolso. E o tal Homem Sem Nome até tem apelido em cada filme: Joe, Manco e Blondie."
+              "O filme ia se chamar <strong>O Magnífico Estrangeiro</strong>. O título novo só veio dias antes da estreia.",
+              "É uma refilmagem não autorizada de <strong>Yojimbo</strong>, do Akira Kurosawa. A produtora japonesa processou e ganhou, e o Kurosawa acabou faturando mais com o acordo do que com o próprio Yojimbo."
             ],
             "media": {
               "provider": "image",
               "src": "",
               "label": "Foto",
               "title": "Foto de Por um Punhado de Dólares",
-              "caption": "O começo da parceria com o Sergio Leone."
+              "caption": "O Homem Sem Nome chegando na cidade."
             }
+          },
+          {
+            "eyebrow": "O figurino",
+            "title": "Poncho, charuto e olhar apertado",
+            "paragraphs": [
+              "O Clint levou de Hollywood a calça jeans, o colete de pele de carneiro e os charutos. O <strong>poncho</strong> foi achado na Espanha e escolhido pelo Leone e pelo figurinista Carlo Simi.",
+              "Aquele olhar apertado famoso vinha do sol forte somado aos refletores do set. E o Leone brincava que o Clint tinha só <strong>duas expressões: com chapéu e sem chapéu</strong>."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "O poncho",
+                "caption": "A peça que virou símbolo do faroeste espaguete."
+              },
+              {
+                "src": "",
+                "title": "O olhar apertado",
+                "caption": "Sol e refletor: o close mais copiado do gênero."
+              },
+              {
+                "src": "",
+                "title": "O charuto",
+                "caption": "Mais um item que ele trouxe de casa."
+              }
+            ]
           },
           {
             "eyebrow": "1965",
             "title": "Por uns Dólares a Mais",
             "paragraphs": [
-              "No segundo filme ele divide a tela com <strong>Lee Van Cleef</strong>, como dois caçadores de recompensa que se juntam pra pegar o mesmo bandido.",
-              "O cachê já pulou pra uns <strong>50 mil dólares</strong>. O faroeste espaguete virou febre e a trilha do <strong>Ennio Morricone</strong> virou assinatura do gênero."
+              "Agora ao lado de <strong>Lee Van Cleef</strong>, como dois caçadores de recompensa atrás do mesmo bandido. O cachê pulou pra <strong>50 mil dólares</strong>.",
+              "Curiosidade: num processo da produtora do primeiro filme, um tribunal italiano decidiu que o Manco desse filme <strong>não é o mesmo personagem</strong> do Joe do primeiro. Os três filmes só chegaram aos Estados Unidos em 1967, todos no mesmo ano, e o Clint virou astro por lá."
             ],
             "media": {
               "provider": "image",
               "src": "",
               "label": "Foto",
-              "title": "Foto de Por uns Dólares a Mais",
-              "caption": "Clint e Lee Van Cleef, os caçadores de recompensa."
+              "title": "Clint e Lee Van Cleef",
+              "caption": "Os caçadores de recompensa de Por uns Dólares a Mais."
             }
           },
           {
             "eyebrow": "1966",
             "title": "Três Homens em Conflito",
             "paragraphs": [
-              "O Bom, o Mau e o Feio: Clint, Lee Van Cleef e <strong>Eli Wallach</strong>, o Tuco, que rouba o filme. O cachê dele já era de 250 mil dólares mais uma porcentagem.",
-              "O cemitério de <strong>Sad Hill</strong> foi construído na Espanha com ajuda de soldados do exército espanhol. Décadas depois, fãs voluntários desenterraram e restauraram o lugar. E a música do duelo final, <strong>The Ecstasy of Gold</strong>, até hoje abre show do Metallica."
+              "O cachê virou <strong>250 mil dólares mais 10% dos lucros</strong>, mais do que o orçamento inteiro do primeiro filme. Mesmo assim o Clint hesitou, com medo de ser ofuscado pelo Tuco do <strong>Eli Wallach</strong>.",
+              "E teve até o Orson Welles avisando o Leone que filme de Guerra Civil era veneno de bilheteria. Deu no que deu: virou um dos faroestes mais famosos de todos os tempos."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "O Bom: Clint como Blondie",
+                "caption": "O Homem Sem Nome no fim da trilogia."
+              },
+              {
+                "src": "",
+                "title": "O Mau: Lee Van Cleef como Sentenza",
+                "caption": "O vilão de olhar gelado."
+              },
+              {
+                "src": "",
+                "title": "O Feio: Eli Wallach como Tuco",
+                "caption": "O personagem que rouba o filme."
+              }
+            ]
+          },
+          {
+            "eyebrow": "Sad Hill",
+            "title": "O cemitério que nunca enterrou ninguém",
+            "paragraphs": [
+              "O cemitério do duelo final foi desenhado pelo Carlo Simi e construído pelo <strong>exército espanhol</strong>, perto de Burgos: cerca de <strong>5 mil túmulos falsos</strong>. Depois das filmagens, ficou abandonado por décadas.",
+              "Em 2015, fãs voluntários desenterraram e restauraram tudo. A história virou o documentário <strong>Desenterrando Sad Hill</strong> (2017), com participação do Clint, do Ennio Morricone e do James Hetfield, do Metallica, banda que abre os shows com The Ecstasy of Gold, a música desse duelo."
             ],
             "media": {
               "provider": "image",
@@ -191,11 +261,31 @@ window.BOTECO_APRESENTACAO = {
         "heroLayout": "landscape",
         "stories": [
           {
+            "eyebrow": "O elenco",
+            "title": "Ninguém queria o Harry",
+            "paragraphs": [
+              "O <strong>Paul Newman</strong> recusou por discordar da política do personagem, e foi ele quem indicou o Clint. O <strong>Frank Sinatra</strong> chegou a negociar, mas desistiu: a .44 Magnum pesava demais pra mão que ele tinha machucado anos antes em Sob o Domínio do Mal.",
+              "John Wayne, Steve McQueen e Robert Mitchum também aparecem na lista de nomes que passaram pelo papel."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Harry Callahan",
+                "caption": "O papel que sobrou pro Clint."
+              },
+              {
+                "src": "",
+                "title": "Clint e Don Siegel no set",
+                "caption": "A dupla que fez o filme acontecer."
+              }
+            ]
+          },
+          {
             "eyebrow": "1971",
             "title": "Perseguidor Implacável",
             "paragraphs": [
-              "O papel passou antes por <strong>Frank Sinatra, John Wayne e Paul Newman</strong>. Sobrou pro Clint, com direção do parceiro <strong>Don Siegel</strong>.",
-              "O vilão, o Escorpião, foi inspirado no <strong>Assassino do Zodíaco</strong>, que aterrorizava San Francisco naquela época. E a pergunta “Do you feel lucky, punk?” entrou pra história."
+              "Direção do parceiro <strong>Don Siegel</strong> e produção da Malpaso, a empresa do Clint. O vilão, o Escorpião, foi inspirado no <strong>Assassino do Zodíaco</strong>, que aterrorizava San Francisco naquela época.",
+              "Custou 4 milhões de dólares e faturou 36 milhões. E a pergunta “Do you feel lucky, punk?” entrou pra história."
             ],
             "media": {
               "provider": "image",
@@ -206,26 +296,56 @@ window.BOTECO_APRESENTACAO = {
             }
           },
           {
+            "eyebrow": "A arma",
+            "title": "A .44 Magnum",
+            "paragraphs": [
+              "O revólver do Harry é um <strong>Smith & Wesson Model 29</strong>, e as vendas dele dispararam depois do filme.",
+              "Curiosidade de bastidor: em 1971 não existia bala de festim nesse calibre, então a produção teve que improvisar pras cenas de tiro."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "A .44 Magnum em close",
+                "caption": "O revólver mais famoso do cinema."
+              },
+              {
+                "src": "",
+                "title": "Harry apontando a arma",
+                "caption": "A pose que virou pôster no mundo inteiro."
+              }
+            ]
+          },
+          {
             "eyebrow": "1973 a 1988",
             "title": "Mais quatro filmes de Harry",
             "paragraphs": [
-              "Vieram <strong>Magnum 44</strong> (1973), <strong>Sem Medo da Morte</strong> (1976), <strong>Impacto Fulminante</strong> (1983) e <strong>Dirty Harry na Lista Negra</strong> (1988).",
-              "Impacto Fulminante é o único que o próprio Clint dirigiu. E no último aparece um tal de <strong>Jim Carrey</strong>, novinho, fazendo um roqueiro."
+              "Vieram <strong>Magnum 44</strong> (1973), <strong>Sem Medo da Morte</strong> (1976), <strong>Impacto Fulminante</strong> (1983) e <strong>Dirty Harry na Lista Negra</strong> (1988). Impacto Fulminante é o único que o próprio Clint dirigiu.",
+              "O último tem o <strong>Liam Neeson</strong> no primeiro filme de ação dele e o <strong>Jim Carrey</strong> no primeiro papel dramático, fazendo o roqueiro Johnny Squares."
             ],
-            "media": {
-              "provider": "image",
-              "src": "",
-              "label": "Foto",
-              "title": "Foto de um dos filmes da série",
-              "caption": "Cinco filmes, quase duas décadas de Harry."
-            }
+            "gallery": [
+              {
+                "src": "",
+                "title": "Magnum 44 (1973)",
+                "caption": "Harry contra policiais justiceiros."
+              },
+              {
+                "src": "",
+                "title": "Sem Medo da Morte (1976)",
+                "caption": "Harry ganha uma parceira."
+              },
+              {
+                "src": "",
+                "title": "Dirty Harry na Lista Negra (1988)",
+                "caption": "Com Liam Neeson e Jim Carrey."
+              }
+            ]
           },
           {
-            "eyebrow": "O bordão",
+            "eyebrow": "1983",
             "title": "Go ahead, make my day",
             "paragraphs": [
-              "A frase de Impacto Fulminante ficou tão famosa que o presidente <strong>Ronald Reagan</strong> usou num discurso em 1985.",
-              "E a .44 Magnum do Harry fez a procura por esse revólver explodir nos Estados Unidos. <strong>Poucos personagens mudaram tanto a cultura pop</strong>."
+              "A frase de Impacto Fulminante ficou em <strong>sexto lugar</strong> na lista das maiores frases do cinema do American Film Institute.",
+              "Em março de 1985, o presidente <strong>Ronald Reagan</strong> usou a frase pra ameaçar vetar um aumento de impostos no Congresso. <strong>Poucos personagens mudaram tanto a cultura pop.</strong>"
             ],
             "media": {
               "provider": "image",
@@ -249,10 +369,10 @@ window.BOTECO_APRESENTACAO = {
         "stories": [
           {
             "eyebrow": "1976",
-            "title": "Antes: Josey Wales, o Fora da Lei",
+            "title": "Josey Wales, o Fora da Lei",
             "paragraphs": [
-              "O Clint começou o filme como ator e terminou como diretor, depois de demitir o diretor original.",
-              "A briga foi tão feia que o sindicato dos diretores criou uma regra pra impedir que isso se repita, conhecida até hoje como <strong>Eastwood Rule</strong>."
+              "O filme começou com o diretor <strong>Philip Kaufman</strong>, mas o Clint se irritou com o jeito lento e detalhista dele e, poucas semanas depois, mandou demitir. Terminou o filme ele mesmo.",
+              "O sindicato dos diretores multou a produção em <strong>60 mil dólares</strong> e criou uma regra proibindo ator ou produtor de demitir o diretor e assumir o lugar dele. Até hoje ela é chamada de <strong>Eastwood Rule</strong>."
             ],
             "media": {
               "provider": "image",
@@ -263,34 +383,59 @@ window.BOTECO_APRESENTACAO = {
             }
           },
           {
+            "eyebrow": "O roteiro",
+            "title": "Uma história que esperou 16 anos",
+            "paragraphs": [
+              "O roteirista <strong>David Webb Peoples</strong> escreveu o texto em 1976, com o título The William Munny Killings. Passou até pelas mãos do Francis Ford Coppola.",
+              "O Clint comprou os direitos em 1983 e <strong>esperou envelhecer</strong> pra ter a idade certa do personagem. Na hora de filmar, mexeu em quase nada: trocou praticamente só o título."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Clint como William Munny",
+                "caption": "O pistoleiro aposentado que volta pra um último trabalho."
+              },
+              {
+                "src": "",
+                "title": "Gene Hackman como Little Bill",
+                "caption": "O xerife que levou o Oscar de Ator Coadjuvante."
+              }
+            ]
+          },
+          {
             "eyebrow": "1992",
             "title": "O faroeste que matou o faroeste",
             "paragraphs": [
-              "O Clint comprou o roteiro anos antes e <strong>esperou envelhecer</strong> pra ter a idade certa do personagem: um pistoleiro aposentado que volta pra um último trabalho.",
-              "Aqui a violência não tem glamour nenhum. Matar pesa, e o herói não é herói. O filme é dedicado a <strong>Sergio e Don</strong>: Leone e Siegel, os dois mestres dele."
+              "Aqui a violência não tem glamour: matar pesa, e o herói não é herói. Os quatro atores principais tinham entre 55 e 62 anos, contra a ideia de que elenco mais velho não leva público ao cinema.",
+              "Levou: faturou cerca de <strong>159 milhões de dólares</strong> no mundo. E fecha com a dedicatória <strong>“Para Sergio e Don”</strong>: Leone e Siegel, os dois mestres dele."
             ],
             "media": {
               "provider": "image",
               "src": "",
               "label": "Foto",
               "title": "Foto de Os Imperdoáveis",
-              "caption": "William Munny, o pistoleiro que queria esquecer o passado."
+              "caption": "William Munny e a chuva, no clímax do filme."
             }
           },
           {
             "eyebrow": "O Oscar",
             "title": "Quatro estatuetas",
             "paragraphs": [
-              "Levou <strong>Melhor Filme, Melhor Diretor, Ator Coadjuvante</strong> pro Gene Hackman e <strong>Montagem</strong>.",
-              "Foi a consagração definitiva: <strong>o caubói do faroeste espaguete virou um dos maiores diretores de Hollywood</strong>."
+              "Foram <strong>nove indicações</strong>, as primeiras da carreira do Clint, inclusive como ator. Levou quatro: <strong>Melhor Filme, Melhor Diretor, Ator Coadjuvante</strong> pro Gene Hackman e <strong>Montagem</strong> pro Joel Cox.",
+              "Foi a consagração: <strong>o caubói do faroeste espaguete virou um dos maiores diretores de Hollywood</strong>."
             ],
-            "media": {
-              "provider": "image",
-              "src": "",
-              "label": "Foto",
-              "title": "Clint com o Oscar de 1993",
-              "caption": "A noite em que o ator virou autor de vez."
-            }
+            "gallery": [
+              {
+                "src": "",
+                "title": "Clint com o Oscar de 1993",
+                "caption": "A noite em que o ator virou autor de vez."
+              },
+              {
+                "src": "",
+                "title": "Gene Hackman com o Oscar",
+                "caption": "Little Bill premiado."
+              }
+            ]
           }
         ]
       },
@@ -301,11 +446,11 @@ window.BOTECO_APRESENTACAO = {
         "intro": "Doze anos depois, aos 74, ele voltou ao palco do Oscar. E de novo saiu com as estatuetas principais.",
         "stories": [
           {
-            "eyebrow": "2004",
-            "title": "O treinador e a lutadora",
+            "eyebrow": "O projeto",
+            "title": "O filme que o estúdio não queria",
             "paragraphs": [
-              "Clint é Frankie Dunn, um treinador de boxe velho e fechado que aceita treinar uma garçonete teimosa, vivida pela <strong>Hilary Swank</strong>, com <strong>Morgan Freeman</strong> narrando a história.",
-              "O que começa como filme de luta vira um dos dramas mais pesados da carreira dele."
+              "A Warner leu o roteiro e torceu o nariz. O Clint avisou que ia fazer o filme <strong>de qualquer jeito</strong>.",
+              "A história vem dos contos do livro <strong>Rope Burns</strong>, de F.X. Toole, adaptados pelo Paul Haggis. Clint é Frankie Dunn, um treinador de boxe fechado que aceita treinar uma garçonete teimosa, vivida pela <strong>Hilary Swank</strong>."
             ],
             "media": {
               "provider": "image",
@@ -316,19 +461,64 @@ window.BOTECO_APRESENTACAO = {
             }
           },
           {
-            "eyebrow": "O Oscar",
-            "title": "Mais quatro estatuetas",
+            "eyebrow": "Bastidores",
+            "title": "37 dias de filmagem",
             "paragraphs": [
-              "Levou <strong>Melhor Filme, Melhor Diretor, Melhor Atriz</strong> pra Hilary Swank e <strong>Ator Coadjuvante</strong> pro Morgan Freeman.",
-              "Com 74 anos, o Clint virou na época <strong>o diretor mais velho a ganhar o Oscar</strong>. E ainda compôs a trilha do filme."
+              "O filme foi rodado em <strong>37 dias</strong>, dois a menos do que o previsto. A Hilary Swank treinou tão pesado que pegou uma infecção numa bolha no pé.",
+              "A rival dela no ringue, a Billie “Urso Azul”, é a <strong>Lucia Rijker</strong>, boxeadora de verdade, considerada uma das melhores do mundo. E o <strong>Morgan Freeman</strong> narra a história como o Scrap."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Hilary Swank treinando",
+                "caption": "A preparação pesada da Maggie."
+              },
+              {
+                "src": "",
+                "title": "Morgan Freeman como Scrap",
+                "caption": "O narrador e amigo do Frankie."
+              },
+              {
+                "src": "",
+                "title": "Lucia Rijker como Billie",
+                "caption": "A boxeadora de verdade no papel da rival."
+              }
+            ]
+          },
+          {
+            "eyebrow": "O diretor",
+            "title": "Clint, o maestro",
+            "paragraphs": [
+              "Além de dirigir e atuar, o Clint <strong>compôs a trilha</strong> do filme.",
+              "E no set ele tinha um costume famoso: em vez de gritar “ação” e “corta”, ele só dizia <strong>“okay”</strong>."
             ],
             "media": {
               "provider": "image",
               "src": "",
               "label": "Foto",
-              "title": "Clint, Hilary Swank e Morgan Freeman no Oscar",
-              "caption": "A segunda dobradinha de Filme e Diretor."
+              "title": "Clint dirigindo Menina de Ouro",
+              "caption": "Diretor, ator e compositor no mesmo filme."
             }
+          },
+          {
+            "eyebrow": "O Oscar",
+            "title": "Mais quatro estatuetas",
+            "paragraphs": [
+              "Levou <strong>Melhor Filme, Melhor Diretor, Melhor Atriz</strong> pra Hilary Swank e <strong>Ator Coadjuvante</strong> pro Morgan Freeman. Faturou mais de 200 milhões de dólares no mundo.",
+              "Aos 74 anos, o Clint virou <strong>o diretor mais velho a ganhar o Oscar</strong>, passando o Roman Polanski, que tinha 68. Esse recorde segue com ele."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Clint com o Oscar de Melhor Diretor",
+                "caption": "O diretor mais velho a vencer."
+              },
+              {
+                "src": "",
+                "title": "Hilary Swank e Morgan Freeman com as estatuetas",
+                "caption": "Dois atores premiados pelo mesmo filme."
+              }
+            ]
           }
         ]
       },
@@ -344,10 +534,10 @@ window.BOTECO_APRESENTACAO = {
         "stories": [
           {
             "eyebrow": "2008",
-            "title": "Gran Torino",
+            "title": "Walt Kowalski",
             "paragraphs": [
-              "Walt Kowalski é um veterano da Guerra da Coreia, rabugento e cheio de preconceito, que acaba protegendo a família de imigrantes vizinha. Boa parte do elenco nunca tinha atuado antes.",
-              "Virou uma das maiores bilheterias da carreira dele, e no fim é o próprio Clint quem <strong>canta a música dos créditos</strong>."
+              "Um veterano da Guerra da Coreia, rabugento e cheio de preconceito, que vive em Detroit e acaba protegendo a família de imigrantes da casa ao lado. Foi o primeiro papel do Clint desde Menina de Ouro.",
+              "Custou entre 25 e 33 milhões de dólares e faturou <strong>270 milhões</strong> no mundo."
             ],
             "media": {
               "provider": "image",
@@ -358,34 +548,74 @@ window.BOTECO_APRESENTACAO = {
             }
           },
           {
-            "eyebrow": "Atrás da câmera",
-            "title": "Dirigindo a si mesmo",
+            "eyebrow": "O elenco",
+            "title": "Gente que nunca tinha atuado",
             "paragraphs": [
-              "Ator e diretor no mesmo set, filmando rápido e com poucas tomadas, do jeito que ele sempre gostou.",
-              "<strong>Era assim desde a Malpaso</strong>: pouco gasto, equipe fiel e nada de enrolação."
+              "Foi o <strong>primeiro grande filme americano com elenco Hmong</strong>. Dos dez atores Hmong escolhidos, <strong>só um já tinha atuado antes</strong>. Parte deles foi achada num torneio de futebol da comunidade em Michigan.",
+              "O protagonista jovem, o Thao, é o Bee Vang, que tinha 16 anos na época."
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Bee Vang como Thao",
+                "caption": "O vizinho que o Walt resolve proteger."
+              },
+              {
+                "src": "",
+                "title": "Ahney Her como Sue",
+                "caption": "A irmã do Thao, que quebra o gelo com o Walt."
+              }
+            ]
+          },
+          {
+            "eyebrow": "Coisa de família",
+            "title": "Gran Torino em casa",
+            "paragraphs": [
+              "A cachorra do Walt, a <strong>Daisy</strong>, é a cachorra de verdade da família Eastwood. O filho <strong>Scott Eastwood</strong> está no elenco e a trilha é do outro filho, o <strong>Kyle Eastwood</strong>, com Michael Stevens.",
+              "E no fim é o próprio Clint quem <strong>canta a música-tema</strong>, junto com o Jamie Cullum."
             ],
             "media": {
               "provider": "image",
               "src": "fotos/05-gran-torino-claquete.jpg",
               "label": "Foto",
               "title": "Clint com a claquete de Gran Torino",
-              "caption": "C. Eastwood escrito na claquete."
+              "caption": "Diretor e ator na mesma cena."
             }
           },
           {
-            "eyebrow": "2018 a 2024",
-            "title": "A Mula, Cry Macho e Jurado Nº 2",
+            "eyebrow": "2018",
+            "title": "A Mula",
             "paragraphs": [
-              "Em <strong>A Mula</strong> (2018), aos 88, ele vive um idoso que vira transportador de droga, numa história baseada em fatos reais. Em <strong>Cry Macho</strong> (2021), aos 91, volta a montar em cavalo.",
-              "<strong>Jurado Nº 2</strong> (2024), só como diretor, foi o último filme. <strong>Mais de 70 anos de carreira, até o fim do jeito dele.</strong>"
+              "Aos 88 anos, ele lançou <strong>dois filmes no mesmo ano</strong>: 15h17: Trem para Paris e A Mula.",
+              "Em A Mula ele vive um idoso que vira transportador do Cartel de Sinaloa, numa história baseada na reportagem do New York Times sobre o <strong>Leo Sharp</strong>, um veterano de guerra que virou a mula mais velha do cartel. Com Bradley Cooper, faturou mais de 170 milhões de dólares."
             ],
             "media": {
               "provider": "image",
               "src": "",
               "label": "Foto",
-              "title": "Clint nos últimos filmes",
-              "caption": "O mesmo olhar, até o último trabalho."
+              "title": "Clint em A Mula",
+              "caption": "Earl Stone, o idoso que virou mula do cartel."
             }
+          },
+          {
+            "eyebrow": "2021 e 2024",
+            "title": "Cry Macho e Jurado Nº 2",
+            "paragraphs": [
+              "Em <strong>Cry Macho</strong>, aos 91, ele virou o ator mais velho a estrelar um filme com o nome acima do título.",
+              "<strong>Jurado Nº 2</strong> (2024), com Nicholas Hoult, ele só dirigiu. A Warner lançou em menos de 50 salas antes de mandar pro streaming. Foi o último filme. <strong>Mais de 70 anos de carreira, até o fim do jeito dele.</strong>"
+            ],
+            "gallery": [
+              {
+                "src": "",
+                "title": "Clint em Cry Macho",
+                "caption": "De volta ao chapéu de caubói, aos 91."
+              },
+              {
+                "src": "",
+                "title": "Bastidores de Jurado Nº 2",
+                "caption": "O último filme, só atrás da câmera."
+              }
+            ]
           }
         ]
       }

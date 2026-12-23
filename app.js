@@ -93,6 +93,34 @@
     `;
   }
 
+  // Galeria: várias fotos no mesmo bloco (story.gallery = [{src, title, caption}]).
+  function galleryTemplate(items){
+    const cols = Math.min(items.length, 3);
+    return `
+      <section class="media-block gallery-block">
+        <div class="media-head">
+          <div>
+            <small>Galeria</small>
+            <strong>${items.length} fotos</strong>
+          </div>
+        </div>
+        <div class="gallery-grid cols-${cols}">
+          ${items.map(it => `
+            <figure class="gallery-item">
+              ${it.src
+                ? `<div class="gallery-frame"><img src="${esc(it.src)}" alt="${esc(it.title || "")}" loading="lazy" referrerpolicy="no-referrer" /></div>`
+                : `<div class="gallery-frame gallery-pending"><span>Foto em preparação</span></div>`}
+              <figcaption>
+                <strong>${esc(it.title || "")}</strong>
+                ${it.caption ? `<span>${esc(it.caption)}</span>` : ""}
+              </figcaption>
+            </figure>
+          `).join("")}
+        </div>
+      </section>
+    `;
+  }
+
   function storyTemplate(story){
     return `
       <article class="story">
@@ -102,6 +130,7 @@
           ${story.paragraphs.map(p => `<p>${p}</p>`).join("")}
         </div>
         ${story.media ? mediaTemplate(story.media) : ""}
+        ${story.gallery && story.gallery.length ? galleryTemplate(story.gallery) : ""}
       </article>
     `;
   }
