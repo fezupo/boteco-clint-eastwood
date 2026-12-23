@@ -12,7 +12,7 @@ window.BOTECO_APRESENTACAO = {
     kicker: "Tema da live",                  // linha pequena acima do título
     title: "CLINT",                          // primeira linha do título
     titleAccent: "EASTWOOD",                 // segunda linha, colorida
-    lead: "Uma frase de abertura que puxa a cadeira do freguês."
+    lead: "O maior caubói do cinema saiu de cena. Puxa a cadeira que hoje o Boteco levanta o copo pro Clint."
   },
 
   // Partes: cada uma vira uma aba. A primeira costuma ser o "Prefácio".
