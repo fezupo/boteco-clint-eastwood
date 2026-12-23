@@ -9,7 +9,7 @@ window.BOTECO_APRESENTACAO = {
   // Capa (topo da página)
   meta: {
     pageTitle: "Clint Eastwood | Boteco RWX",   // nome na aba do navegador
-    kicker: "Boteco RWX apresenta",           // linha pequena acima do título
+    kicker: "Tema da live",                  // linha pequena acima do título
     title: "CLINT",                          // primeira linha do título
     titleAccent: "EASTWOOD",                 // segunda linha, colorida
     lead: "Uma frase de abertura que puxa a cadeira do freguês."
